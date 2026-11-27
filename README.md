@@ -1,69 +1,40 @@
-# Necero Mavromatis - Portfolio Website
+# N. Mavromatis — Operations & Systems
 
-Welcome to my developer portfolio!  
-This site showcases my growth as a rookie coder, my web projects, and my journey as a racing enthusiast. Built with HTML, CSS, and JavaScript, and powered by GitHub Pages.
+My personal portfolio: IT and hardware operations, Linux homelabbing, web builds and sim racing.
 
----
+**Live site:** <https://necero71.github.io/necero.github.io/>
 
-## 🚀 Features
+## What's on the site
 
-- **Personal Introduction**  
-  A quick snapshot of who I am and what I enjoy, both as a developer and gamer.
+- **About** — background and core skills
+- **Professional Operations** — work experience
+- **Recent Builds** — [MK PITWALL](https://github.com/Necero71/MK-Pitwall), [MK NAVKIT](https://github.com/Necero71/MKNav), [MK-DEX](https://github.com/Necero71/MK-DEX) (in development) and [FYR_SPEEDZ](https://github.com/Necero71/FYR-SPEEDZ)
+- **Lab & Specializations** — filterable cards for Linux and servers, hardware modding, and sim and media
+- **Connect** — [Mavro Kinetic](https://necero71.github.io/Mavro.Kinetic.com/), GitHub and email
 
-- **Projects Showcase**  
-  Highlights of personal and collaborative projects, with short descriptions and live/previews links.
+Includes a responsive layout and a light/dark theme toggle.
 
-- **Gallery**  
-  Screenshots from sim racing, coding journey, and digital assets.
+## Tech stack
 
-- **Responsive Design**  
-  Clean experience on desktop and mobile with dark/light mode support.
+- HTML, CSS and vanilla JavaScript (no framework, no build step)
+- Google Fonts: Inter and JetBrains Mono
+- Hosted on GitHub Pages
 
-- **Accessible**  
-  Uses semantic HTML, proper alt text, and easy keyboard navigation.
+## Run locally
 
----
+```bash
+git clone https://github.com/Necero71/necero.github.io.git
+cd necero.github.io
+python3 -m http.server 8000
+```
 
-## 📂 Live Site
+Then open <http://localhost:8000>.
 
-You can view the site live:  
-[https://necero71.github.io/necero.github.io/]
+## Contact
 
----
-
-## 🛠️ Tech Stack
-
-- HTML5 + CSS3 (custom, no frameworks)
-- Vanilla JavaScript
-- [GitHub Pages](https://pages.github.com/) for hosting
+- Email: <neceroxloud71@gmail.com>
+- GitHub: [Necero71](https://github.com/Necero71)
 
 ---
 
-## 🔥 Quick Start
-
-1. Clone the repo:
-    ```
-    git clone https://github.com/Necero71/necero.github.io.git
-    ```
-2. Open `index.html` in your browser.
-3. To contribute or customize, edit HTML, CSS, or JS, then push changes to the `main` branch.
-
----
-
-## ⚡️ Roadmap / Ideas
-
-- More interactive project demos
-- Blog posts about my coding and racing progress
-- Video gallery
-
----
-
-## 🙌 Contact
-
-Found a bug, want to collaborate, or just say hi?  
-Email: [neceroxloud71@gmail.com]  
-GitHub: [Necero71](https://github.com/Necero71)
-
----
-
-> © 2026 Necero Mavromatis. All rights reserved.
+© 2026 N. Mavromatis. All rights reserved.
