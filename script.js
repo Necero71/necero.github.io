@@ -20,7 +20,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // 2. Interactive Card Filtering
     const filterButtons = document.querySelectorAll('.filter-btn');
-    const cards = document.querySelectorAll('.card');
+    const cards = document.querySelectorAll('.section-lab .card');
 
     filterButtons.forEach(button => {
         button.addEventListener('click', () => {

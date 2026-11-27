@@ -66,4 +66,4 @@ GitHub: [Necero71](https://github.com/Necero71)
 
 ---
 
-> © 2025 Necero Mavromatis. All rights reserved.
+> © 2026 Necero Mavromatis. All rights reserved.
